@@ -57,11 +57,20 @@ Atte: Julio Munoz
 
 ### Misión Marte: salva la base
 
-- **Descripción y objetivo:** El jugador controla un robot explorador que debe recoger componentes energéticos mientras esquiva meteoritos.
-- **Controles:** Flechas del teclado.
-- **Enlace al proyecto:** [Jugar en Scratch](AQUÍ_TU_ENLACE)
+- **Descripción y objetivo:** Es un videojuego ambientado en la superficie de Marte, en el que el jugador controla un robot explorador encargado de recuperar baterías para abastecer de energía a una base espacial. Cada batería recogida suma un punto, mientras que las colisiones con los meteoritos restan una vida. El objetivo es conseguir diez puntos antes de agotar todas las vidas. El videojuego permite trabajar conceptos básicos de programación como las variables, los bucles, los condicionales, los eventos y la detección de colisiones, relacionándolos con la robótica y la exploración espacial.
+
+- **Controles:**
+  - **Flecha arriba:** Mover hacia arriba.
+  - **Flecha abajo:** Mover hacia abajo.
+  - **Flecha izquierda:** Mover hacia la izquierda.
+  - **Flecha derecha:** Mover hacia la derecha.
+  - **Bandera verde:** Iniciar o reiniciar la partida.
+
+- **Enlace al proyecto:** [Jugar en Scratch](https://scratch.mit.edu/projects/1450997781/)
 
 ### Posibles mejoras futuras
 
-- Incorporar diferentes niveles de dificultad.
-- Introducir nuevos obstáculos y recursos energéticos.
+- **Dificultad progresiva:** Aumentar la velocidad y el número de meteoritos a medida que el jugador consigue puntos.
+- **Ampliación de las misiones:** Incorporar diferentes escenarios planetarios y nuevos componentes tecnológicos necesarios para reparar la base.
+- **Gestión de la energía:** Introducir un sistema de consumo energético del robot que obligue al jugador a gestionar sus recursos durante la exploración.
+
