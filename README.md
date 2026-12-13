@@ -51,17 +51,3 @@ Atte: Julio Munoz
 - Incorporar diferentes órganos del cuerpo humano como escenarios.
 - Añadir un sistema de vidas.
 
-
-
-## Juego de José María Montes González
-
-### Misión Marte: salva la base
-
-- **Descripción y objetivo:** El jugador controla un robot explorador que debe recoger componentes energéticos mientras esquiva meteoritos.
-- **Controles:** Flechas del teclado.
-- **Enlace al proyecto:** [Jugar en Scratch](AQUÍ_TU_ENLACE)
-
-### Posibles mejoras futuras
-
-- Incorporar diferentes niveles de dificultad.
-- Introducir nuevos obstáculos y recursos energéticos.
