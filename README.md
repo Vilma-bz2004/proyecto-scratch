@@ -41,7 +41,7 @@ Atte: Julio Munoz
   - **Flecha izquierda:** Mover hacia la izquierda.
   - **Flecha derecha:** Mover hacia la derecha.
 
-- **Archivo del proyecto:** [Nanorrobot en Scratch](Untitled%20copy.sb3)
+  - **Enlace al proyecto:** [Jugar en Scratch](https://scratch.mit.edu/projects/1450978798)
 
 ### Posibles mejoras futuras
 
