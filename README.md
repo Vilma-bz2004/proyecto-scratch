@@ -29,3 +29,24 @@ La realizacion de este pequeño juego en SCRATCH permite la adquisicion de conce
 >- **EFECTO FONDO DE COLORES:** Se puede pensar en hacer el fondo encerrado por el marco >color verde cambie de color en la medida en que se incorporen mas naves.  
   
 Atte: Julio Munoz
+## Juego de Clara Bussieres López
+
+### Nanorrobot: misión antibacteriana
+
+- **Descripción y objetivo:** Es un videojuego educativo ambientado en el interior del cuerpo humano. El jugador controla un nanorrobot cuya misión es eliminar bacterias, evitando los virus y los glóbulos rojos. Cada bacteria suma un punto, mientras que los glóbulos rojos restan un punto y los virus restan dos. Además, al recoger un medicamento se consiguen cinco segundos adicionales. El objetivo es alcanzar diez puntos antes de que finalice la cuenta atrás de treinta segundos. El juego combina el aprendizaje de la programación con conceptos de biología y biotecnología.
+
+- **Controles:**
+  - **Flecha arriba:** Mover hacia arriba.
+  - **Flecha abajo:** Mover hacia abajo.
+  - **Flecha izquierda:** Mover hacia la izquierda.
+  - **Flecha derecha:** Mover hacia la derecha.
+
+- **Archivo del proyecto:** [Nanorrobot en Scratch](Untitled%20copy.sb3)
+
+### Posibles mejoras futuras
+
+- Incorporar diferentes niveles de dificultad.
+- Añadir efectos sonoros.
+- Introducir nuevos microorganismos.
+- Incorporar diferentes órganos del cuerpo humano como escenarios.
+- Añadir un sistema de vidas.
